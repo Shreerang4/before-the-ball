@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!requirements.txt
+!package*.json
+!vite.config.js
+!index.html
+!*.jsx
+!style.css
+!*.py
+!data/
+!data/**
