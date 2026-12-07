@@ -1,4 +1,4 @@
-﻿import hashlib
+import hashlib
 import json
 import os
 import secrets
@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 from fastapi import HTTPException
 
 load_dotenv(encoding="utf-8-sig")
-DB = Path(os.getenv("DATABASE_PATH", ".runtime/before-the-ball.sqlite3"))
+DB = Path(os.getenv("DATABASE_PATH", ".runtime/before-the-ball.sqlite3").strip())
 DEFAULT = {"milestone": True, "close": True, "favorite": ""}
 TTL = 60 * 60 * 24 * 14
 
